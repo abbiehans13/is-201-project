@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal music journal by Abbie Hansen, with favorite artists and live music.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Music Journal | Abbie Hansen</title>
+  <link rel="stylesheet" href="music.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="page-shell header-row">
+      <a class="wordmark" href="music.html" aria-label="Music journal home">
+        <span class="wordmark-icon" aria-hidden="true">♪</span>
+        <span>Encore Notes</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Résumé</a>
+        <a href="music.html" aria-current="page">Music</a>
+        <a href="encore-finder.html">Encore Finder</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="page-shell hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">A personal music journal</p>
+          <h1 id="hero-title">Songs for the moments that stay.</h1>
+          <p class="hero-intro">A listening journal by <strong>Abbie Hansen</strong>—favorite artists, saved sounds, and live music worth replaying.</p>
+          <a class="button-link" href="#favorite-artists">Read the journal <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/music-notes.svg" alt="A vinyl record surrounded by music notes and sound waves">
+          <figcaption>Notes from the listening room</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="page-shell page-content">
+      <section class="journal-section genre-section" id="favorite-artists" aria-labelledby="artists-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The regular rotation</p>
+            <h2 id="artists-heading">Favorite artists &amp; songs</h2>
+          </div>
+        </div>
+        <div class="genre-layout">
+          <p class="genre-intro">Songs I connect with each artist.</p>
+          <div class="genre-panel">
+            <ul class="genre-list">
+              <li>Noah Kahan
+                <ul><li>All My Love</li></ul>
+              </li>
+              <li>Ethan Regan
+                <ul><li>Closer to You</li></ul>
+              </li>
+              <li>The Tabernacle Choir at Temple Square
+                <ul><li>I Am a Child of God</li></ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="journal-section live-section" id="live-music-and-data" aria-labelledby="live-heading">
+        <div class="section-heading live-heading">
+          <div>
+            <p class="eyebrow">The live version</p>
+            <h2 id="live-heading">Live music and data</h2>
+          </div>
+          <p class="section-aside">A show on screen, a story in the numbers.</p>
+        </div>
+
+        <div class="live-grid">
+          <article class="live-card video-card">
+            <div class="live-card-heading">
+              <div>
+                <p class="eyebrow">A live performance</p>
+                <h3>Noah Kahan Tiny Desk Concert</h3>
+              </div>
+              <span class="live-badge">Watch</span>
+            </div>
+            <div class="video-frame">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/M34D3Ktovfw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <p class="card-description">Noah Kahan, live.</p>
+          </article>
+
+    
+
+          <article class="live-card tableau-card">
+            <div class="live-card-heading">
+              <div>
+                <p class="eyebrow">Interactive chart</p>
+                <h3>Spotify Billions Club</h3>
+              </div>
+              <span class="live-badge">Live Tableau</span>
+            </div>
+            <div class="tableau-container" id="viz1796335343448" style="position: relative; width: 100%; max-width: 100%;">
+              <noscript>
+                <a href="#live-music-and-data">
+                  <img alt="Spotify Billions Club Tableau dashboard" src="https://public.tableau.com/static/images/Sp/SpotifyBillionsClub_17340200627600/Dash/1_rss.png" style="display: block; width: 100%; max-width: 100%; border: none;">
+                </a>
+              </noscript>
+              <object class="tableauViz" style="display: none; width: 100%; max-width: 100%;">
+                <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+                <param name="embed_code_version" value="3">
+                <param name="site_root" value="">
+                <param name="name" value="SpotifyBillionsClub_17340200627600/Dash">
+                <param name="tabs" value="no">
+                <param name="toolbar" value="yes">
+                <param name="static_image" value="https://public.tableau.com/static/images/Sp/SpotifyBillionsClub_17340200627600/Dash/1.png">
+                <param name="animate_transition" value="yes">
+                <param name="display_static_image" value="yes">
+                <param name="display_spinner" value="yes">
+                <param name="display_overlay" value="yes">
+                <param name="display_count" value="yes">
+                <param name="language" value="en-US">
+              </object>
+            </div>
+            <script>
+              (function () {
+                var divElement = document.getElementById('viz1796335343448');
+                var vizElement = divElement.getElementsByTagName('object')[0];
+                vizElement.style.width = '100%';
+                vizElement.style.maxWidth = '100%';
+                vizElement.style.height = '927px';
+                var scriptElement = document.createElement('script');
+                scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
+              }());
+            </script>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-row">
+      <p>Encore Notes <span aria-hidden="true">·</span> Abbie Hansen</p>
+      <a href="#main-content">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
